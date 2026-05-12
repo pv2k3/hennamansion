@@ -70,7 +70,7 @@ export default function ContactPage() {
   }
 
   const inputClass =
-    'bg-ivory border border-taupe/30 focus:border-burgundy text-text px-4 py-3 w-full outline-none transition-all text-sm'
+    'bg-white border border-border focus:border-green text-text px-4 py-3 w-full outline-none transition-all text-sm'
   const labelClass = 'block text-muted text-xs tracking-[0.3em] uppercase font-body mb-2'
 
   return (
@@ -94,7 +94,7 @@ export default function ContactPage() {
             <div className="mt-10">
               {contactItems.map((item) => (
                 <div key={item.label} className="flex items-start gap-4 mb-8">
-                  <span className="text-burgundy text-xl mt-0.5">{item.icon}</span>
+                  <span className="text-green text-xl mt-0.5">{item.icon}</span>
                   <div>
                     <p className="font-body text-xs tracking-widest uppercase text-muted mb-1">
                       {item.label}
@@ -107,7 +107,7 @@ export default function ContactPage() {
             <div className="flex gap-6 mt-4">
               <a
                 href="https://instagram.com/hennamansion"
-                className="text-burgundy text-xs tracking-widest hover:text-text transition-colors"
+                className="text-green text-xs tracking-widest hover:text-text transition-colors"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -115,7 +115,7 @@ export default function ContactPage() {
               </a>
               <a
                 href="https://facebook.com/hennamansion"
-                className="text-burgundy text-xs tracking-widest hover:text-text transition-colors"
+                className="text-green text-xs tracking-widest hover:text-text transition-colors"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -123,7 +123,7 @@ export default function ContactPage() {
               </a>
               <a
                 href="https://wa.me/919876543210"
-                className="text-burgundy text-xs tracking-widest hover:text-text transition-colors"
+                className="text-green text-xs tracking-widest hover:text-text transition-colors"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -135,8 +135,8 @@ export default function ContactPage() {
           {/* Right: Form */}
           <div data-aos="fade-left">
             {submitted ? (
-              <div className="bg-burgundy/5 border border-burgundy/20 p-10 text-center">
-                <p className="font-display text-2xl text-burgundy">
+              <div className="bg-green/5 border border-green/20 p-10 text-center">
+                <p className="font-display text-2xl text-green">
                   Thank you, {form.name}!
                 </p>
                 <p className="text-muted text-sm mt-3">
@@ -249,7 +249,7 @@ export default function ContactPage() {
 
                 <button
                   type="submit"
-                  className="bg-burgundy hover:bg-burgundy/90 text-ivory w-full py-4 text-xs tracking-widest font-body transition-all"
+                  className="bg-green hover:bg-green-dark text-white w-full py-4 text-xs tracking-widest font-body transition-all"
                 >
                   Send Enquiry
                 </button>
@@ -265,10 +265,10 @@ export default function ContactPage() {
           <SectionHeading label="FAQs" title="Common Questions" />
           <div className="mt-12">
             {faqs.map((faq, i) => (
-              <div key={i} className="border-b border-taupe/30">
+              <div key={i} className="border-b border-border">
                 <button
                   onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                  className="w-full flex justify-between items-center py-5 text-text text-sm tracking-wide hover:text-burgundy transition-colors text-left"
+                  className="w-full flex justify-between items-center py-5 text-text text-sm tracking-wide hover:text-green transition-colors text-left"
                 >
                   <span>{faq.q}</span>
                   <span className="text-gold text-lg ml-4 shrink-0">

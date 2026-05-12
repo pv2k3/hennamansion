@@ -54,8 +54,8 @@ export default function GalleryPage() {
                 onClick={() => setActiveCategory(cat)}
                 className={`px-6 py-2 text-xs tracking-[0.3em] uppercase border transition-all ${
                   activeCategory === cat
-                    ? 'bg-burgundy text-ivory border-burgundy'
-                    : 'border-taupe/40 text-muted hover:border-burgundy hover:text-burgundy'
+                    ? 'bg-green text-white border-green'
+                    : 'border-border text-muted hover:border-green hover:text-green'
                 }`}
               >
                 {cat}
@@ -81,7 +81,7 @@ export default function GalleryPage() {
                   className="w-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-text/0 group-hover:bg-text/20 transition-all flex items-center justify-center">
-                  <span className="text-ivory opacity-0 group-hover:opacity-100 transition-opacity text-xs tracking-widest">VIEW</span>
+                  <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity text-xs tracking-widest">VIEW</span>
                 </div>
               </div>
             ))}

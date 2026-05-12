@@ -51,7 +51,7 @@ export default function ServicesPage() {
               fill
               className="object-cover"
             />
-            <div className="absolute -top-6 -left-6 w-16 h-16 bg-burgundy flex items-center justify-center font-display text-champagne text-2xl font-light z-10">
+            <div className="absolute -top-6 -left-6 w-16 h-16 flex items-center justify-center font-display text-white text-2xl font-light z-10" style={{backgroundColor:'#3D5A47'}}>
               01
             </div>
           </div>
@@ -113,7 +113,7 @@ export default function ServicesPage() {
               fill
               className="object-cover"
             />
-            <div className="absolute -top-6 -right-6 w-16 h-16 bg-burgundy flex items-center justify-center font-display text-champagne text-2xl font-light z-10">
+            <div className="absolute -top-6 -right-6 w-16 h-16 flex items-center justify-center font-display text-white text-2xl font-light z-10" style={{backgroundColor:'#3D5A47'}}>
               02
             </div>
           </div>
@@ -131,7 +131,7 @@ export default function ServicesPage() {
               fill
               className="object-cover"
             />
-            <div className="absolute -top-6 -left-6 w-16 h-16 bg-burgundy flex items-center justify-center font-display text-champagne text-2xl font-light z-10">
+            <div className="absolute -top-6 -left-6 w-16 h-16 flex items-center justify-center font-display text-white text-2xl font-light z-10" style={{backgroundColor:'#3D5A47'}}>
               03
             </div>
           </div>
@@ -160,7 +160,7 @@ export default function ServicesPage() {
       </section>
 
       {/* 3. Packages */}
-      <section className="py-32 bg-champagne pattern-bg">
+      <section className="py-32 bg-bg-alt pattern-bg">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading
             label="Investment"
@@ -172,19 +172,19 @@ export default function ServicesPage() {
             <div
               data-aos="zoom-in"
               data-aos-delay="0"
-              className="bg-bg border border-taupe/30 p-12 text-center flex flex-col"
+              className="bg-bg border border-border p-12 text-center flex flex-col"
             >
               <span className="text-gold text-xs tracking-[0.4em] uppercase mb-4 block">Silver</span>
               <div className="font-display text-6xl text-text font-light">₹15,000</div>
               <p className="text-muted text-sm mb-8 mt-2">Essential Bridal</p>
               <ul className="flex flex-col flex-1 mb-0">
                 {['Bridal Mehendi (both hands)', 'Basic Hair Styling', '1 Hour Makeup', 'Organic Henna Cone'].map((f) => (
-                  <li key={f} className="text-muted text-sm py-3 border-b border-taupe/20">{f}</li>
+                  <li key={f} className="text-muted text-sm py-3 border-b border-border">{f}</li>
                 ))}
               </ul>
               <a
                 href="/contact"
-                className="border border-burgundy text-burgundy w-full py-4 text-xs tracking-widest hover:bg-burgundy hover:text-ivory transition-all mt-8 block text-center"
+                className="border border-green text-green w-full py-4 text-xs tracking-widest hover:bg-green hover:text-white transition-all mt-8 block text-center"
               >
                 Enquire Now
               </a>
@@ -194,12 +194,13 @@ export default function ServicesPage() {
             <div
               data-aos="zoom-in"
               data-aos-delay="150"
-              className="bg-burgundy p-12 text-center shadow-2xl scale-105 flex flex-col"
+              className="p-12 text-center shadow-2xl scale-105 flex flex-col"
+              style={{backgroundColor:'#2A3D30'}}
             >
-              <span className="text-champagne/60 text-xs tracking-[0.4em] uppercase mb-2 block">Gold</span>
+              <span className="text-white/60 text-xs tracking-[0.4em] uppercase mb-2 block">Gold</span>
               <span className="text-gold text-xs mb-2 block">Most Popular</span>
-              <div className="font-display text-6xl text-champagne font-light">₹35,000</div>
-              <p className="text-champagne/70 text-sm mb-8 mt-2">Complete Bridal</p>
+              <div className="font-display text-6xl text-white font-light">₹35,000</div>
+              <p className="text-white/70 text-sm mb-8 mt-2">Complete Bridal</p>
               <ul className="flex flex-col flex-1 mb-0">
                 {[
                   'Full Bridal Mehendi',
@@ -209,12 +210,12 @@ export default function ServicesPage() {
                   'Organic Bridal Kit',
                   'Day-of Touch-up Kit',
                 ].map((f) => (
-                  <li key={f} className="text-champagne/70 text-sm py-3 border-b border-champagne/10">{f}</li>
+                  <li key={f} className="text-white/70 text-sm py-3 border-b border-white/10">{f}</li>
                 ))}
               </ul>
               <a
                 href="/contact"
-                className="bg-champagne text-burgundy w-full py-4 text-xs tracking-widest hover:bg-ivory transition-all mt-8 block text-center"
+                className="bg-gold text-text w-full py-4 text-xs tracking-widest hover:opacity-90 transition-all mt-8 block text-center"
               >
                 Enquire Now
               </a>
@@ -224,7 +225,7 @@ export default function ServicesPage() {
             <div
               data-aos="zoom-in"
               data-aos-delay="300"
-              className="bg-bg border border-taupe/30 p-12 text-center flex flex-col"
+              className="bg-bg border border-border p-12 text-center flex flex-col"
             >
               <span className="text-gold text-xs tracking-[0.4em] uppercase mb-4 block">Platinum</span>
               <div className="font-display text-6xl text-text font-light">₹65,000</div>
@@ -238,12 +239,12 @@ export default function ServicesPage() {
                   'Premium Organic Kit',
                   'Personal Artist On Call',
                 ].map((f) => (
-                  <li key={f} className="text-muted text-sm py-3 border-b border-taupe/20">{f}</li>
+                  <li key={f} className="text-muted text-sm py-3 border-b border-border">{f}</li>
                 ))}
               </ul>
               <a
                 href="/contact"
-                className="border border-burgundy text-burgundy w-full py-4 text-xs tracking-widest hover:bg-burgundy hover:text-ivory transition-all mt-8 block text-center"
+                className="border border-green text-green w-full py-4 text-xs tracking-widest hover:bg-green hover:text-white transition-all mt-8 block text-center"
               >
                 Enquire Now
               </a>

@@ -66,7 +66,7 @@ const features = [
 
 function getBadgeClass(badge: string) {
   if (badge === 'Popular') return 'bg-gold text-text'
-  return 'bg-burgundy text-champagne'
+  return 'bg-green text-white'
 }
 
 export default function ProductsPage() {
@@ -100,7 +100,7 @@ export default function ProductsPage() {
                 key={product.name}
                 data-aos="zoom-in"
                 data-aos-delay={String((i % 3) * 100)}
-                className="bg-bg border border-taupe/20 hover:border-burgundy/30 hover:shadow-lg transition-all overflow-hidden"
+                className="bg-bg border border-border hover:border-green/40 hover:shadow-lg transition-all overflow-hidden"
               >
                 <div className="relative h-64">
                   <Image
@@ -122,7 +122,7 @@ export default function ProductsPage() {
                   <p className="text-muted text-sm leading-relaxed mb-6">{product.desc}</p>
                   <a
                     href="/contact"
-                    className="block w-full border border-burgundy text-burgundy py-3 text-xs tracking-widest hover:bg-burgundy hover:text-ivory transition-all text-center"
+                    className="block w-full border border-green text-green py-3 text-xs tracking-widest hover:bg-green hover:text-white transition-all text-center"
                   >
                     Enquire Now
                   </a>
@@ -155,7 +155,7 @@ export default function ProductsPage() {
                 data-aos-delay={String(i * 100)}
                 className="text-center"
               >
-                <div className="text-burgundy text-4xl mb-6">{feature.icon}</div>
+                <div className="text-green text-4xl mb-6">{feature.icon}</div>
                 <h3 className="font-display text-2xl text-text mb-4">{feature.title}</h3>
                 <p className="text-muted text-sm leading-relaxed">{feature.desc}</p>
               </div>

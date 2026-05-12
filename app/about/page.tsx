@@ -62,7 +62,7 @@ export default function AboutPage() {
                 className="object-cover"
               />
             </div>
-            <div className="absolute -bottom-10 -right-10 w-52 h-64 border-4 border-ivory shadow-2xl overflow-hidden">
+            <div className="absolute -bottom-10 -right-10 w-52 h-64 border-4 border-white shadow-2xl overflow-hidden">
               <Image
                 src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&q=80"
                 alt="Bridal mehendi detail"
@@ -110,7 +110,7 @@ export default function AboutPage() {
       </div>
 
       {/* 4. Stats */}
-      <section className="py-24 bg-burgundy">
+      <section className="py-24" style={{backgroundColor:'#2A3D30'}}>
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
           {stats.map((stat, i) => (
             <div
@@ -119,10 +119,10 @@ export default function AboutPage() {
               data-aos-delay={String(i * 100)}
               className="text-center"
             >
-              <span className="font-display text-6xl text-champagne font-light block">
+              <span className="font-display text-6xl text-gold font-light block">
                 {stat.number}
               </span>
-              <span className="text-champagne/60 text-xs tracking-[0.3em] uppercase mt-2 block">
+              <span className="text-white/60 text-xs tracking-[0.3em] uppercase mt-2 block">
                 {stat.label}
               </span>
             </div>
@@ -140,7 +140,7 @@ export default function AboutPage() {
                 key={v.title}
                 data-aos="fade-up"
                 data-aos-delay={v.delay}
-                className="overflow-hidden border border-taupe/20"
+                className="overflow-hidden border border-border"
               >
                 <div className="relative h-64">
                   <Image src={v.image} alt={v.title} fill className="object-cover" />
