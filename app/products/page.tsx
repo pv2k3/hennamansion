@@ -4,9 +4,7 @@ import SectionHeading from '../components/SectionHeading'
 import CTABanner from '../components/CTABanner'
 
 export const metadata = {
-  title: 'Organic Henna Products — Henna Mansion',
-  description:
-    "Shop Henna Mansion's range of organic henna cones, bridal kits, and natural beauty products. PPD-free, chemical-free.",
+  title: 'Organic Products — Henna Mansion',
 }
 
 const products = [
@@ -67,8 +65,8 @@ const features = [
 ]
 
 function getBadgeClass(badge: string) {
-  if (badge === 'Popular') return 'bg-green text-ivory'
-  return 'bg-gold text-bg'
+  if (badge === 'Popular') return 'bg-gold text-text'
+  return 'bg-burgundy text-champagne'
 }
 
 export default function ProductsPage() {
@@ -80,8 +78,8 @@ export default function ProductsPage() {
         image="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=1920&q=80"
       />
 
-      {/* Brand Story Intro */}
-      <section className="py-20 bg-bg">
+      {/* Brand Story */}
+      <section className="py-24 bg-bg">
         <div className="max-w-3xl mx-auto text-center px-6" data-aos="fade-up">
           <SectionHeading label="Our Promise" title="Pure. Natural. Radiant." />
           <p className="font-body text-muted text-sm leading-relaxed mt-8">
@@ -93,7 +91,7 @@ export default function ProductsPage() {
       </section>
 
       {/* Product Grid */}
-      <section className="py-24 bg-bg-alt">
+      <section className="py-32 bg-bg-alt">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading label="Shop" title="Our Collection" />
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
@@ -102,15 +100,16 @@ export default function ProductsPage() {
                 key={product.name}
                 data-aos="zoom-in"
                 data-aos-delay={String((i % 3) * 100)}
-                className="bg-bg border border-green/20 hover:border-gold/30 transition-all overflow-hidden"
+                className="bg-bg border border-taupe/20 hover:border-burgundy/30 hover:shadow-lg transition-all overflow-hidden"
               >
-                <Image
-                  src={product.image}
-                  alt={product.name}
-                  width={600}
-                  height={400}
-                  className="w-full h-56 object-cover"
-                />
+                <div className="relative h-64">
+                  <Image
+                    src={product.image}
+                    alt={product.name}
+                    fill
+                    className="object-cover"
+                  />
+                </div>
                 <div className="p-8">
                   {product.badge && (
                     <span
@@ -119,11 +118,11 @@ export default function ProductsPage() {
                       {product.badge}
                     </span>
                   )}
-                  <h3 className="font-display text-xl text-ivory mb-3">{product.name}</h3>
+                  <h3 className="font-display text-xl text-text mb-3">{product.name}</h3>
                   <p className="text-muted text-sm leading-relaxed mb-6">{product.desc}</p>
                   <a
                     href="/contact"
-                    className="block w-full border border-gold text-gold py-3 text-xs tracking-widest hover:bg-gold hover:text-bg transition-all text-center"
+                    className="block w-full border border-burgundy text-burgundy py-3 text-xs tracking-widest hover:bg-burgundy hover:text-ivory transition-all text-center"
                   >
                     Enquire Now
                   </a>
@@ -134,8 +133,18 @@ export default function ProductsPage() {
         </div>
       </section>
 
+      {/* Full-width image break */}
+      <div className="relative h-[40vh]">
+        <Image
+          src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=1920&q=80"
+          alt="Henna artistry"
+          fill
+          className="object-cover"
+        />
+      </div>
+
       {/* Why Organic */}
-      <section className="py-24 bg-bg">
+      <section className="py-32 bg-bg">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading label="Our Difference" title="Why Choose Organic?" />
           <div className="grid lg:grid-cols-3 gap-8 mt-16">
@@ -146,8 +155,8 @@ export default function ProductsPage() {
                 data-aos-delay={String(i * 100)}
                 className="text-center"
               >
-                <div className="text-gold text-4xl mb-6">{feature.icon}</div>
-                <h3 className="font-display text-2xl text-ivory mb-4">{feature.title}</h3>
+                <div className="text-burgundy text-4xl mb-6">{feature.icon}</div>
+                <h3 className="font-display text-2xl text-text mb-4">{feature.title}</h3>
                 <p className="text-muted text-sm leading-relaxed">{feature.desc}</p>
               </div>
             ))}

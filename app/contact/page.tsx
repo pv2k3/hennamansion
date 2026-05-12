@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: 'Can I see more of your work before booking?',
-    a: 'Of course! Visit our Gallery page or follow us on Instagram @HennaMansion for our latest work. We\'re happy to share our portfolio during your consultation.',
+    a: "Of course! Visit our Gallery page or follow us on Instagram @HennaMansion for our latest work. We're happy to share our portfolio during your consultation.",
   },
 ]
 
@@ -70,8 +70,8 @@ export default function ContactPage() {
   }
 
   const inputClass =
-    'bg-bg-alt border border-green/20 focus:border-gold text-ivory px-4 py-3 w-full outline-none transition-all text-sm'
-  const labelClass = 'block text-muted text-xs tracking-widest uppercase mb-2'
+    'bg-ivory border border-taupe/30 focus:border-burgundy text-text px-4 py-3 w-full outline-none transition-all text-sm'
+  const labelClass = 'block text-muted text-xs tracking-[0.3em] uppercase font-body mb-2'
 
   return (
     <>
@@ -82,7 +82,7 @@ export default function ContactPage() {
       />
 
       {/* Contact + Form */}
-      <section className="py-24 bg-bg">
+      <section className="py-32 bg-bg">
         <div className="grid lg:grid-cols-2 gap-16 max-w-7xl mx-auto px-6">
           {/* Left: Contact Info */}
           <div data-aos="fade-right">
@@ -94,12 +94,12 @@ export default function ContactPage() {
             <div className="mt-10">
               {contactItems.map((item) => (
                 <div key={item.label} className="flex items-start gap-4 mb-8">
-                  <span className="text-gold text-xl mt-0.5">{item.icon}</span>
+                  <span className="text-burgundy text-xl mt-0.5">{item.icon}</span>
                   <div>
                     <p className="font-body text-xs tracking-widest uppercase text-muted mb-1">
                       {item.label}
                     </p>
-                    <p className="font-body text-ivory text-sm">{item.value}</p>
+                    <p className="font-body text-text text-sm">{item.value}</p>
                   </div>
                 </div>
               ))}
@@ -107,7 +107,7 @@ export default function ContactPage() {
             <div className="flex gap-6 mt-4">
               <a
                 href="https://instagram.com/hennamansion"
-                className="text-gold text-xs tracking-widest hover:text-ivory transition-colors"
+                className="text-burgundy text-xs tracking-widest hover:text-text transition-colors"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -115,7 +115,7 @@ export default function ContactPage() {
               </a>
               <a
                 href="https://facebook.com/hennamansion"
-                className="text-gold text-xs tracking-widest hover:text-ivory transition-colors"
+                className="text-burgundy text-xs tracking-widest hover:text-text transition-colors"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -123,7 +123,7 @@ export default function ContactPage() {
               </a>
               <a
                 href="https://wa.me/919876543210"
-                className="text-gold text-xs tracking-widest hover:text-ivory transition-colors"
+                className="text-burgundy text-xs tracking-widest hover:text-text transition-colors"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -135,11 +135,11 @@ export default function ContactPage() {
           {/* Right: Form */}
           <div data-aos="fade-left">
             {submitted ? (
-              <div className="bg-green/10 border border-green p-8 text-center">
-                <p className="font-display text-ivory text-2xl mb-3">
+              <div className="bg-burgundy/5 border border-burgundy/20 p-10 text-center">
+                <p className="font-display text-2xl text-burgundy">
                   Thank you, {form.name}!
                 </p>
-                <p className="text-muted text-sm">
+                <p className="text-muted text-sm mt-3">
                   We&apos;ve received your enquiry and will be in touch within 24 hours.
                 </p>
               </div>
@@ -158,7 +158,7 @@ export default function ContactPage() {
                     className={inputClass}
                   />
                   {errors.name && (
-                    <p className="text-red-400 text-xs mt-1">{errors.name}</p>
+                    <p className="text-red-600 text-xs mt-1">{errors.name}</p>
                   )}
                 </div>
 
@@ -175,7 +175,7 @@ export default function ContactPage() {
                     className={inputClass}
                   />
                   {errors.phone && (
-                    <p className="text-red-400 text-xs mt-1">{errors.phone}</p>
+                    <p className="text-red-600 text-xs mt-1">{errors.phone}</p>
                   )}
                 </div>
 
@@ -192,7 +192,7 @@ export default function ContactPage() {
                     className={inputClass}
                   />
                   {errors.email && (
-                    <p className="text-red-400 text-xs mt-1">{errors.email}</p>
+                    <p className="text-red-600 text-xs mt-1">{errors.email}</p>
                   )}
                 </div>
 
@@ -215,7 +215,7 @@ export default function ContactPage() {
                     <option value="Organic Products Enquiry">Organic Products Enquiry</option>
                   </select>
                   {errors.service && (
-                    <p className="text-red-400 text-xs mt-1">{errors.service}</p>
+                    <p className="text-red-600 text-xs mt-1">{errors.service}</p>
                   )}
                 </div>
 
@@ -249,7 +249,7 @@ export default function ContactPage() {
 
                 <button
                   type="submit"
-                  className="w-full bg-green hover:bg-green-dark text-ivory py-4 tracking-widest text-xs transition-all"
+                  className="bg-burgundy hover:bg-burgundy/90 text-ivory w-full py-4 text-xs tracking-widest font-body transition-all"
                 >
                   Send Enquiry
                 </button>
@@ -265,10 +265,10 @@ export default function ContactPage() {
           <SectionHeading label="FAQs" title="Common Questions" />
           <div className="mt-12">
             {faqs.map((faq, i) => (
-              <div key={i} className="border-b border-green/20">
+              <div key={i} className="border-b border-taupe/30">
                 <button
                   onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                  className="w-full flex justify-between items-center py-5 text-ivory text-sm tracking-wide hover:text-gold transition-colors text-left"
+                  className="w-full flex justify-between items-center py-5 text-text text-sm tracking-wide hover:text-burgundy transition-colors text-left"
                 >
                   <span>{faq.q}</span>
                   <span className="text-gold text-lg ml-4 shrink-0">

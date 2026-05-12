@@ -5,14 +5,14 @@ import CTABanner from '@/app/components/CTABanner'
 
 export const metadata = {
   title: 'About Maimuna Mavi — Henna Mansion',
-  description:
-    'Learn about Maimuna Mavi, founder of Henna Mansion, and her journey as a luxury bridal mehendi and makeup artist.',
+  description: 'Learn about Maimuna Mavi, founder of Henna Mansion.',
 }
 
 const stats = [
   { number: '500+', label: 'Brides Adorned' },
-  { number: '10+', label: 'Years of Experience' },
-  { number: '100%', label: 'Organic Products' },
+  { number: '10+', label: 'Years of Artistry' },
+  { number: '100%', label: 'Organic' },
+  { number: '4.9★', label: 'Average Rating' },
 ]
 
 const values = [
@@ -20,16 +20,22 @@ const values = [
     symbol: '❋',
     title: 'Heritage',
     desc: 'Rooted in centuries of Indian bridal tradition, every design honours the art forms passed down through generations.',
+    image: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=600&q=80',
+    delay: '0',
   },
   {
     symbol: '✦',
     title: 'Luxury',
     desc: 'We believe every bride deserves an experience that is unhurried, personalised, and utterly indulgent.',
+    image: 'https://images.unsplash.com/photo-1548142813-c348350df52b?w=600&q=80',
+    delay: '150',
   },
   {
     symbol: '◈',
     title: 'Care',
     desc: 'From the organic ingredients in our henna to the patience in our consultations — care is at the heart of everything we do.',
+    image: 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=600&q=80',
+    delay: '300',
   },
 ]
 
@@ -44,34 +50,47 @@ export default function AboutPage() {
       />
 
       {/* 2. Story Section */}
-      <section className="py-24 bg-bg">
-        <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
-          {/* Left — image */}
-          <div data-aos="fade-right">
-            <Image
-              src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80"
-              alt="Maimuna Mavi"
-              width={600}
-              height={700}
-              className="w-full h-full object-cover"
-            />
+      <section className="py-32 bg-bg">
+        <div className="max-w-7xl mx-auto px-6 lg:px-12 grid lg:grid-cols-2 gap-24 items-center">
+          {/* Left — stacked image collage */}
+          <div data-aos="fade-right" className="relative pb-10 pr-10">
+            <div className="relative h-[550px]">
+              <Image
+                src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80"
+                alt="Maimuna Mavi at work"
+                fill
+                className="object-cover"
+              />
+            </div>
+            <div className="absolute -bottom-10 -right-10 w-52 h-64 border-4 border-ivory shadow-2xl overflow-hidden">
+              <Image
+                src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&q=80"
+                alt="Bridal mehendi detail"
+                fill
+                className="object-cover"
+              />
+            </div>
           </div>
 
           {/* Right — text */}
-          <div data-aos="fade-left" className="flex flex-col gap-6">
-            <SectionHeading center={false} label="Founder" title="Maimuna Mavi" />
-            <p className="text-muted text-sm leading-relaxed">
-              Maimuna Mavi founded Henna Mansion with a singular vision: to bring world-class
-              bridal artistry to every bride who deserves to feel extraordinary on her most
-              important day.
+          <div data-aos="fade-left">
+            <p className="text-gold text-xs tracking-[0.5em] uppercase font-body mb-4">Founder</p>
+            <h2 className="font-display font-light text-5xl text-text tracking-wide mb-8">
+              Maimuna Mavi
+            </h2>
+            <blockquote className="border-l-2 border-gold pl-6 mb-8 font-display italic text-xl text-muted">
+              "I don't just apply henna — I tell your love story through art."
+            </blockquote>
+            <p className="text-muted text-sm leading-loose font-body mb-5">
+              Maimuna Mavi founded Henna Mansion with a singular vision: to bring world-class bridal
+              artistry to every bride who deserves to feel extraordinary on her most important day.
             </p>
-            <p className="text-muted text-sm leading-relaxed">
-              With over a decade of experience and hundreds of brides adorned, Maimuna has
-              developed a signature style that seamlessly blends the richness of Mughal artistry,
-              the delicacy of Rajasthani motifs, and the sophistication of contemporary bridal
-              aesthetics.
+            <p className="text-muted text-sm leading-loose font-body mb-5">
+              With over a decade of experience and hundreds of brides adorned, Maimuna has developed
+              a signature style that seamlessly blends the richness of Mughal artistry with
+              contemporary bridal aesthetics.
             </p>
-            <p className="text-muted text-sm leading-relaxed">
+            <p className="text-muted text-sm leading-loose font-body">
               Every consultation is personal. Every design is unique. Every bride leaves Henna
               Mansion feeling like royalty.
             </p>
@@ -79,22 +98,31 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 3. Stats Row */}
-      <section className="py-16 bg-bg-alt">
-        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3">
+      {/* 3. Full-width image */}
+      <div className="relative h-[50vh]">
+        <Image
+          src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80"
+          alt="Bridal celebration"
+          fill
+          className="object-cover"
+        />
+        <div className="absolute inset-0 bg-text/5" />
+      </div>
+
+      {/* 4. Stats */}
+      <section className="py-24 bg-burgundy">
+        <div className="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
           {stats.map((stat, i) => (
             <div
               key={stat.label}
               data-aos="zoom-in"
-              data-aos-delay={i * 100}
-              className={`flex flex-col items-center text-center py-8 md:py-0 ${
-                i > 0
-                  ? 'md:border-l md:border-gold/30'
-                  : ''
-              }`}
+              data-aos-delay={String(i * 100)}
+              className="text-center"
             >
-              <span className="font-display text-5xl text-gold">{stat.number}</span>
-              <span className="text-muted text-sm tracking-widest uppercase mt-3">
+              <span className="font-display text-6xl text-champagne font-light block">
+                {stat.number}
+              </span>
+              <span className="text-champagne/60 text-xs tracking-[0.3em] uppercase mt-2 block">
                 {stat.label}
               </span>
             </div>
@@ -102,28 +130,33 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 4. Values Section */}
-      <section className="py-24 bg-bg">
+      {/* 5. Values */}
+      <section className="py-32 bg-bg-alt pattern-bg">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading label="Our Philosophy" title="The Pillars of Henna Mansion" />
           <div className="grid lg:grid-cols-3 gap-8 mt-16">
-            {values.map((v, i) => (
+            {values.map((v) => (
               <div
                 key={v.title}
-                data-aos="zoom-in"
-                data-aos-delay={i * 100}
-                className="border border-green/20 bg-bg-alt p-10 text-center hover:border-gold/30 transition-all"
+                data-aos="fade-up"
+                data-aos-delay={v.delay}
+                className="overflow-hidden border border-taupe/20"
               >
-                <div className="text-gold text-4xl mb-4">{v.symbol}</div>
-                <h3 className="font-display text-2xl text-ivory mb-4">{v.title}</h3>
-                <p className="text-muted text-sm leading-relaxed">{v.desc}</p>
+                <div className="relative h-64">
+                  <Image src={v.image} alt={v.title} fill className="object-cover" />
+                </div>
+                <div className="p-8 bg-bg">
+                  <div className="text-gold text-3xl mb-4">{v.symbol}</div>
+                  <h3 className="font-display text-2xl text-text mb-3">{v.title}</h3>
+                  <p className="text-muted text-sm leading-loose">{v.desc}</p>
+                </div>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 5. CTA */}
+      {/* 6. CTA */}
       <CTABanner
         headline="Begin Your Bridal Journey"
         subtext="Book a personal consultation with Maimuna today."
