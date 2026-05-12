@@ -9,37 +9,37 @@ export const metadata = {
 
 const products = [
   {
-    image: 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=700&q=85',
     name: 'Organic Henna Cone',
     desc: 'Our signature organic henna cone delivers rich, dark stains without any harmful chemicals. Perfect for professional artists and home use.',
     badge: 'Bestseller',
   },
   {
-    image: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1609902726285-00668009f004?w=700&q=85',
     name: 'Bridal Mehendi Kit',
     desc: 'The complete bridal kit includes 6 organic cones, an aftercare oil, and a design inspiration booklet. Everything your artist needs.',
     badge: 'New',
   },
   {
-    image: 'https://images.unsplash.com/photo-1548142813-c348350df52b?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1512341689857-198e7e2f3ca8?w=700&q=85',
     name: 'Natural Henna Powder',
     desc: '100% pure, sifted henna powder sourced from Rajasthan. Mix with lemon juice and essential oils for a potent, aromatic paste.',
     badge: null,
   },
   {
-    image: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=700&q=85',
     name: 'Aftercare Glow Oil',
     desc: 'A blend of eucalyptus, lavender, and coconut oil to seal your henna design and enhance the depth of colour. Apply after cone removal.',
     badge: null,
   },
   {
-    image: 'https://images.unsplash.com/photo-1583736902935-6b52b2b2359e?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1516478379578-ea8bea43365f?w=700&q=85',
     name: 'Family Mehendi Set',
     desc: 'A curated set of 12 organic cones ideal for pre-wedding functions. Enough for the whole family to celebrate.',
     badge: 'Popular',
   },
   {
-    image: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1529636798458-92182e662485?w=700&q=85',
     name: 'Artisan Gift Box',
     desc: 'A beautifully packaged gift set featuring 3 organic cones, aftercare oil, and a luxury pouch. Perfect for bridal gifts and favours.',
     badge: 'Limited',
@@ -75,7 +75,7 @@ export default function ProductsPage() {
       <PageHero
         title="Organic Products"
         subtitle="Nature's finest, for your skin"
-        image="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=1920&q=80"
+        image="https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=1920&q=85"
       />
 
       {/* Brand Story */}
@@ -136,8 +136,8 @@ export default function ProductsPage() {
       {/* Full-width image break */}
       <div className="relative h-[40vh]">
         <Image
-          src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=1920&q=80"
-          alt="Henna artistry"
+          src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=1920&q=85"
+          alt="Bridal ceremony"
           fill
           className="object-cover"
         />

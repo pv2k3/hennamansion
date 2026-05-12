@@ -20,21 +20,21 @@ const values = [
     symbol: '❋',
     title: 'Heritage',
     desc: 'Rooted in centuries of Indian bridal tradition, every design honours the art forms passed down through generations.',
-    image: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=700&q=85',
     delay: '0',
   },
   {
     symbol: '✦',
     title: 'Luxury',
     desc: 'We believe every bride deserves an experience that is unhurried, personalised, and utterly indulgent.',
-    image: 'https://images.unsplash.com/photo-1548142813-c348350df52b?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=700&q=85',
     delay: '150',
   },
   {
     symbol: '◈',
     title: 'Care',
     desc: 'From the organic ingredients in our henna to the patience in our consultations — care is at the heart of everything we do.',
-    image: 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1548142813-c348350df52b?w=700&q=85',
     delay: '300',
   },
 ]
@@ -46,7 +46,7 @@ export default function AboutPage() {
       <PageHero
         title="Our Story"
         subtitle="The art behind every bride's dream"
-        image="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=1920&q=80"
+        image="https://images.unsplash.com/photo-1583508915901-b5f84c1dcde1?w=1920&q=85"
       />
 
       {/* 2. Story Section */}
@@ -56,7 +56,7 @@ export default function AboutPage() {
           <div data-aos="fade-right" className="relative pb-10 pr-10">
             <div className="relative h-[550px]">
               <Image
-                src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80"
+                src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=900&q=85"
                 alt="Maimuna Mavi at work"
                 fill
                 className="object-cover"
@@ -64,7 +64,7 @@ export default function AboutPage() {
             </div>
             <div className="absolute -bottom-10 -right-10 w-52 h-64 border-4 border-white shadow-2xl overflow-hidden">
               <Image
-                src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&q=80"
+                src="https://images.unsplash.com/photo-1609902726285-00668009f004?w=500&q=85"
                 alt="Bridal mehendi detail"
                 fill
                 className="object-cover"
@@ -101,7 +101,7 @@ export default function AboutPage() {
       {/* 3. Full-width image */}
       <div className="relative h-[50vh]">
         <Image
-          src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80"
+          src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=85"
           alt="Bridal celebration"
           fill
           className="object-cover"
@@ -110,7 +110,7 @@ export default function AboutPage() {
       </div>
 
       {/* 4. Stats */}
-      <section className="py-24" style={{backgroundColor:'#2A3D30'}}>
+      <section className="py-24" style={{background:'linear-gradient(135deg, #2E5D3F 0%, #1E3D2A 100%)'}}>
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
           {stats.map((stat, i) => (
             <div

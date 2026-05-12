@@ -49,7 +49,7 @@ export default function Home() {
                 { title: 'Memorable Service', desc: 'Unforgettable celebrations' },
               ].map((block) => (
                 <div key={block.title} className="flex items-start gap-3">
-                  <div className="w-8 h-8 rounded-full bg-green/10 flex items-center justify-center shrink-0">
+                  <div className="w-8 h-8 rounded-full flex items-center justify-center shrink-0" style={{backgroundColor:'#E8F0EB'}}>
                     <span className="text-green text-sm">✓</span>
                   </div>
                   <div>
@@ -74,27 +74,27 @@ export default function Home() {
               {/* Main large image — right side, full height */}
               <div className="absolute right-0 top-0 w-3/4 h-full overflow-hidden">
                 <Image
-                  src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=800&q=85"
+                  src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=900&q=85"
                   fill
-                  alt="Bridal mehendi"
+                  alt="Bridal portrait"
                   className="object-cover"
                 />
               </div>
               {/* Second image — left, top, overlapping */}
               <div className="absolute left-0 top-8 w-2/5 h-52 overflow-hidden border-4 border-white shadow-lg z-10">
                 <Image
-                  src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&q=85"
+                  src="https://images.unsplash.com/photo-1609902726285-00668009f004?w=500&q=85"
                   fill
-                  alt="Bridal makeup"
+                  alt="Bridal mehendi"
                   className="object-cover"
                 />
               </div>
               {/* Third image — left, bottom */}
               <div className="absolute left-4 bottom-8 w-2/5 h-48 overflow-hidden border-4 border-white shadow-lg z-10">
                 <Image
-                  src="https://images.unsplash.com/photo-1548142813-c348350df52b?w=500&q=85"
+                  src="https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=500&q=85"
                   fill
-                  alt="Bridal hair"
+                  alt="Henna art on hands"
                   className="object-cover"
                 />
               </div>
@@ -120,7 +120,7 @@ export default function Home() {
             {/* Row 1 */}
             <div className="col-span-2 relative h-64 overflow-hidden group" data-aos="fade-up" data-aos-delay="0">
               <Image
-                src="https://images.unsplash.com/photo-1604604994333-f1b0e9471186?w=800&q=85"
+                src="https://images.unsplash.com/photo-1609902726285-00668009f004?w=900&q=85"
                 fill
                 alt="Bridal mehendi art"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -128,9 +128,9 @@ export default function Home() {
             </div>
             <div className="col-span-1 relative h-64 overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
               <Image
-                src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=600&q=85"
+                src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=85"
                 fill
-                alt="Bridal beauty"
+                alt="Bridal makeup"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
             </div>
@@ -145,9 +145,9 @@ export default function Home() {
             {/* Row 2 */}
             <div className="col-span-1 relative h-60 overflow-hidden group" data-aos="fade-up" data-aos-delay="50">
               <Image
-                src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=600&q=85"
+                src="https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=600&q=85"
                 fill
-                alt="Henna art"
+                alt="Henna hands"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
             </div>
@@ -161,9 +161,9 @@ export default function Home() {
             </div>
             <div className="col-span-2 relative h-60 overflow-hidden group" data-aos="fade-up" data-aos-delay="150">
               <Image
-                src="https://images.unsplash.com/photo-1583736902935-6b52b2b2359e?w=800&q=85"
+                src="https://images.unsplash.com/photo-1583508915901-b5f84c1dcde1?w=900&q=85"
                 fill
-                alt="Mehendi design"
+                alt="Bridal portrait"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
             </div>
@@ -181,34 +181,34 @@ export default function Home() {
       </section>
 
       {/* Section 4: Services / Facilities */}
-      <section className="py-20" style={{ backgroundColor: '#2A3D30' }}>
+      <section className="py-20" style={{background:'linear-gradient(135deg, #1E3D2A 0%, #2E5D3F 100%)'}}>
         <div className="max-w-7xl mx-auto px-6 text-center">
           <div data-aos="fade-up" className="text-center mb-14">
             <h2 className="font-display font-light text-4xl md:text-5xl text-white tracking-wide">Our Services</h2>
             <p className="font-body text-white/55 text-sm mt-4 max-w-2xl mx-auto leading-relaxed">
               Experience world-class artistry designed to elevate every moment of your celebration. From intricate mehendi to stunning makeup, we provide everything for an exceptional experience.
             </p>
-            <div className="w-16 h-px mx-auto mt-6" style={{ background: 'rgba(168,132,58,0.5)' }} />
+            <div className="w-16 h-px mx-auto mt-6" style={{ background: 'rgba(196,154,60,0.5)' }} />
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
             {[
               {
-                img: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=200&q=80',
+                img: 'https://images.unsplash.com/photo-1609902726285-00668009f004?w=200&q=80',
                 alt: 'Bridal Mehendi',
                 title: 'Bridal Mehendi',
                 desc: 'Intricate patterns crafted with 100% organic henna for the modern bride',
                 delay: '0',
               },
               {
-                img: 'https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=200&q=80',
+                img: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=200&q=80',
                 alt: 'Grand Makeup',
                 title: 'Bridal Makeup',
                 desc: 'Elegant airbrush makeup techniques that last from ceremony to celebration',
                 delay: '100',
               },
               {
-                img: 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=200&q=80',
+                img: 'https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=200&q=80',
                 alt: 'Organic Henna',
                 title: 'Organic Henna',
                 desc: 'Pure, chemical-free henna products sourced directly from Rajasthan',
@@ -247,21 +247,38 @@ export default function Home() {
       </section>
 
       {/* Section 5: Stats Row */}
-      <section className="py-16 bg-bg-alt">
+      <section className="py-16" style={{background:'linear-gradient(135deg, #2E5D3F 0%, #1E3D2A 100%)'}}>
         <div className="grid grid-cols-2 md:grid-cols-4 max-w-5xl mx-auto px-6">
           {stats.map((stat, i) => (
             <div
               key={stat.label}
               data-aos="zoom-in"
               data-aos-delay={String(i * 100)}
-              className={`text-center py-8 ${i < stats.length - 1 ? 'border-r border-border' : ''}`}
+              className={`text-center py-8 ${i < stats.length - 1 ? 'border-r border-white/15' : ''}`}
             >
-              <p className="font-display text-5xl text-green font-light">{stat.number}</p>
-              <p className="font-body text-muted text-xs tracking-[0.3em] uppercase mt-1">{stat.label}</p>
+              <p className="font-display text-5xl text-gold font-light">{stat.number}</p>
+              <p className="font-body text-white/60 text-xs tracking-[0.3em] uppercase mt-1">{stat.label}</p>
             </div>
           ))}
         </div>
       </section>
+
+      {/* Decorative image banner */}
+      <div className="relative h-72 overflow-hidden">
+        <Image
+          src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=85"
+          fill alt="Indian wedding celebration" className="object-cover object-center"
+        />
+        <div className="absolute inset-0" style={{background: 'linear-gradient(to right, rgba(30,61,42,0.85) 0%, rgba(30,61,42,0.4) 50%, rgba(30,61,42,0.1) 100%)'}} />
+        <div className="relative z-10 h-full flex items-center px-12 md:px-24">
+          <div>
+            <p className="font-body text-xs tracking-[0.5em] uppercase mb-3" style={{color:'#E8C56A'}}>The Henna Mansion Promise</p>
+            <h3 className="font-display font-light text-4xl md:text-5xl text-white tracking-wide max-w-lg leading-snug">
+              Every Bride. Every Detail. Perfectly Crafted.
+            </h3>
+          </div>
+        </div>
+      </div>
 
       {/* Section 6: Testimonials */}
       <TestimonialCarousel />

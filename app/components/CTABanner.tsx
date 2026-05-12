@@ -3,7 +3,7 @@ interface CTABannerProps { headline: string; subtext?: string; buttonText?: stri
 
 export default function CTABanner({ headline, subtext, buttonText = 'Book Your Bridal Session', buttonHref = '/contact' }: CTABannerProps) {
   return (
-    <section data-aos="fade-in" className="py-20 text-center px-6" style={{backgroundColor:'#2A3D30'}}>
+    <section data-aos="fade-in" className="py-20 text-center px-6" style={{backgroundColor:'#1E3D2A'}}>
       <p className="font-body text-gold text-xs tracking-[0.4em] uppercase mb-4">Get in Touch</p>
       <h2 className="font-display font-light text-4xl md:text-5xl text-white tracking-wide max-w-2xl mx-auto mb-4">{headline}</h2>
       {subtext && <p className="font-body text-white/55 text-sm max-w-xl mx-auto mb-8">{subtext}</p>}

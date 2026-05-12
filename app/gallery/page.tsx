@@ -7,22 +7,26 @@ import PageHero from '../components/PageHero'
 import SectionHeading from '../components/SectionHeading'
 
 const images = [
-  { src: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=800&q=80', alt: 'Intricate bridal mehendi design', category: 'Bridal Mehendi' },
-  { src: 'https://images.unsplash.com/photo-1583736902935-6b52b2b2359e?w=800&q=80', alt: 'Bridal mehendi close-up', category: 'Bridal Mehendi' },
-  { src: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80', alt: 'Bridal makeup look', category: 'Makeup' },
-  { src: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80', alt: 'Wedding ceremony', category: 'Events' },
-  { src: 'https://images.unsplash.com/photo-1548142813-c348350df52b?w=800&q=80', alt: 'Bridal hair styling', category: 'Hairstyle' },
-  { src: 'https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=800&q=80', alt: 'Henna cone application', category: 'Bridal Mehendi' },
-  { src: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=80', alt: 'Bridal portrait', category: 'Makeup' },
-  { src: 'https://images.unsplash.com/photo-1614159102098-b79e17d5be94?w=800&q=80', alt: 'Indian bridal hair', category: 'Hairstyle' },
-  { src: 'https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?w=800&q=80', alt: 'Henna pattern detail', category: 'Bridal Mehendi' },
-  { src: 'https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=800&q=80', alt: 'Bridal ceremony', category: 'Events' },
-  { src: 'https://images.unsplash.com/photo-1583391733975-f8d68b87e0f4?w=800&q=80', alt: 'Mehendi patterns', category: 'Bridal Mehendi' },
-  { src: 'https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?w=800&q=80', alt: 'Bridal eye makeup', category: 'Makeup' },
-  { src: 'https://images.unsplash.com/photo-1529636798458-92182e662485?w=800&q=80', alt: 'Wedding celebration', category: 'Events' },
-  { src: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&q=80', alt: 'Elegant hairstyle', category: 'Hairstyle' },
-  { src: 'https://images.unsplash.com/photo-1583391734123-9f2b15d70e01?w=800&q=80', alt: 'Henna hand art', category: 'Bridal Mehendi' },
-  { src: 'https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=800&q=80', alt: 'Bridal beauty', category: 'Makeup' },
+  // Bridal Mehendi (5)
+  { src: 'https://images.unsplash.com/photo-1609902726285-00668009f004?w=800&q=85', alt: 'Intricate bridal mehendi design', category: 'Bridal Mehendi' },
+  { src: 'https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=800&q=85', alt: 'Henna art on hands', category: 'Bridal Mehendi' },
+  { src: 'https://images.unsplash.com/photo-1516478379578-ea8bea43365f?w=800&q=85', alt: 'Elegant mehendi patterns', category: 'Bridal Mehendi' },
+  { src: 'https://images.unsplash.com/photo-1455165814004-1126a7199f9b?w=800&q=85', alt: 'Traditional mehendi art', category: 'Bridal Mehendi' },
+  { src: 'https://images.unsplash.com/photo-1512341689857-198e7e2f3ca8?w=800&q=85', alt: 'Vibrant henna design', category: 'Bridal Mehendi' },
+  // Makeup (4)
+  { src: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=85', alt: 'Bridal makeup look', category: 'Makeup' },
+  { src: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=85', alt: 'Luxury bridal makeup', category: 'Makeup' },
+  { src: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=800&q=85', alt: 'Bridal portrait', category: 'Makeup' },
+  { src: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=85', alt: 'Beautiful bride', category: 'Makeup' },
+  // Hairstyle (4)
+  { src: 'https://images.unsplash.com/photo-1548142813-c348350df52b?w=800&q=85', alt: 'Bridal hairstyle', category: 'Hairstyle' },
+  { src: 'https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?w=800&q=85', alt: 'Elegant hair styling', category: 'Hairstyle' },
+  { src: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&q=85', alt: 'Bridal hair art', category: 'Hairstyle' },
+  { src: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=800&q=85', alt: 'Wedding hairstyle', category: 'Hairstyle' },
+  // Events (3)
+  { src: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=85', alt: 'Wedding celebration', category: 'Events' },
+  { src: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=85', alt: 'Bridal ceremony', category: 'Events' },
+  { src: 'https://images.unsplash.com/photo-1583508915901-b5f84c1dcde1?w=800&q=85', alt: 'Bridal portrait shoot', category: 'Events' },
 ]
 
 const categories = ['All', 'Bridal Mehendi', 'Makeup', 'Hairstyle', 'Events']
@@ -35,7 +39,7 @@ export default function GalleryPage() {
 
   return (
     <>
-      <PageHero title="Our Portfolio" subtitle="Every design tells a love story" image="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=1920&q=80" />
+      <PageHero title="Our Portfolio" subtitle="Every design tells a love story" image="https://images.unsplash.com/photo-1609902726285-00668009f004?w=1920&q=85" />
 
       <section className="py-24 bg-bg">
         <div className="max-w-7xl mx-auto px-6">

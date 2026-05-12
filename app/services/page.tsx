@@ -37,7 +37,7 @@ export default function ServicesPage() {
       <PageHero
         title="Our Services"
         subtitle="Crafted for the discerning bride"
-        image="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80"
+        image="https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=85"
       />
 
       {/* 2. Service Block 1 — bg-bg, image left */}
@@ -46,12 +46,12 @@ export default function ServicesPage() {
           {/* Image left */}
           <div data-aos="fade-right" className="relative h-[580px]">
             <Image
-              src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=900&q=80"
+              src="https://images.unsplash.com/photo-1609902726285-00668009f004?w=1000&q=85"
               alt="Bridal Mehendi"
               fill
               className="object-cover"
             />
-            <div className="absolute -top-6 -left-6 w-16 h-16 flex items-center justify-center font-display text-white text-2xl font-light z-10" style={{backgroundColor:'#3D5A47'}}>
+            <div className="absolute -top-6 -left-6 w-16 h-16 flex items-center justify-center font-display text-white text-2xl font-light z-10" style={{backgroundColor:'#2E5D3F'}}>
               01
             </div>
           </div>
@@ -108,12 +108,12 @@ export default function ServicesPage() {
           {/* Image right */}
           <div data-aos="fade-left" className="relative h-[580px]">
             <Image
-              src="https://images.unsplash.com/photo-1548142813-c348350df52b?w=900&q=80"
+              src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1000&q=85"
               alt="Makeup & Hair Styling"
               fill
               className="object-cover"
             />
-            <div className="absolute -top-6 -right-6 w-16 h-16 flex items-center justify-center font-display text-white text-2xl font-light z-10" style={{backgroundColor:'#3D5A47'}}>
+            <div className="absolute -top-6 -right-6 w-16 h-16 flex items-center justify-center font-display text-white text-2xl font-light z-10" style={{backgroundColor:'#2E5D3F'}}>
               02
             </div>
           </div>
@@ -126,12 +126,12 @@ export default function ServicesPage() {
           {/* Image left */}
           <div data-aos="fade-right" className="relative h-[580px]">
             <Image
-              src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=900&q=80"
+              src="https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=1000&q=85"
               alt="Organic Henna Products"
               fill
               className="object-cover"
             />
-            <div className="absolute -top-6 -left-6 w-16 h-16 flex items-center justify-center font-display text-white text-2xl font-light z-10" style={{backgroundColor:'#3D5A47'}}>
+            <div className="absolute -top-6 -left-6 w-16 h-16 flex items-center justify-center font-display text-white text-2xl font-light z-10" style={{backgroundColor:'#2E5D3F'}}>
               03
             </div>
           </div>
@@ -195,7 +195,7 @@ export default function ServicesPage() {
               data-aos="zoom-in"
               data-aos-delay="150"
               className="p-12 text-center shadow-2xl scale-105 flex flex-col"
-              style={{backgroundColor:'#2A3D30'}}
+              style={{background:'linear-gradient(135deg, #2E5D3F 0%, #1E3D2A 100%)'}}
             >
               <span className="text-white/60 text-xs tracking-[0.4em] uppercase mb-2 block">Gold</span>
               <span className="text-gold text-xs mb-2 block">Most Popular</span>
