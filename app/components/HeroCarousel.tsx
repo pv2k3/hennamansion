@@ -1,5 +1,4 @@
 'use client'
-
 import Link from 'next/link'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { Autoplay, EffectFade, Pagination } from 'swiper/modules'
@@ -8,64 +7,36 @@ import 'swiper/css/effect-fade'
 import 'swiper/css/pagination'
 
 const slides = [
-  'https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=1920&q=80',
-  'https://images.unsplash.com/photo-1583736902935-6b52b2b2359e?w=1920&q=80',
-  'https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=80',
+  { src: 'https://images.unsplash.com/photo-1604604994333-f1b0e9471186?w=1920&q=85', alt: 'Luxury bridal mehendi' },
+  { src: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=1920&q=85', alt: 'Intricate henna designs' },
+  { src: 'https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=1920&q=85', alt: 'Bridal beauty' },
 ]
 
 export default function HeroCarousel() {
   return (
     <>
       <style>{`
-        .swiper-pagination-bullet {
-          background: #B8860B !important;
-          opacity: 0.5;
-        }
-        .swiper-pagination-bullet-active {
-          background: #B8860B !important;
-          opacity: 1;
-        }
+        .swiper-pagination-bullet { background: #A8843A !important; opacity: 0.45; width: 8px; height: 8px; }
+        .swiper-pagination-bullet-active { opacity: 1 !important; background: #A8843A !important; }
+        .swiper-pagination { bottom: 28px !important; }
       `}</style>
-      <Swiper
-        modules={[Autoplay, EffectFade, Pagination]}
-        effect="fade"
-        loop
-        autoplay={{ delay: 4000, disableOnInteraction: false }}
-        pagination={{ clickable: true }}
-        className="w-full h-screen"
-      >
-        {slides.map((src, i) => (
+      <Swiper modules={[Autoplay, EffectFade, Pagination]} effect="fade" loop
+        autoplay={{ delay: 5000, disableOnInteraction: false }}
+        pagination={{ clickable: true }} className="w-full h-screen">
+        {slides.map((slide, i) => (
           <SwiperSlide key={i}>
-            <div
-              className="relative w-full h-screen bg-center bg-cover"
-              style={{ backgroundImage: `url('${src}')` }}
-            >
-              {/* Overlay */}
-              <div className="absolute inset-0 bg-bg-dark/45" />
-
-              {/* Centered content */}
+            <div className="relative w-full h-screen bg-center bg-cover" style={{backgroundImage:`url('${slide.src}')`}}>
+              <div className="absolute inset-0" style={{background:'linear-gradient(to bottom, rgba(28,43,34,0.55) 0%, rgba(28,43,34,0.35) 50%, rgba(28,43,34,0.65) 100%)'}} />
               <div className="relative z-10 flex flex-col items-center justify-center h-full text-center px-6">
-                <p className="text-champagne/80 text-xs tracking-[0.6em] uppercase font-body mb-6">
-                  Luxury Bridal Studio
-                </p>
-
-                <div className="w-24 h-px bg-gold/50 mx-auto mb-6" />
-
-                <h1 className="font-display font-light text-7xl md:text-9xl text-ivory tracking-[0.12em]">
-                  Henna Mansion
+                <p className="font-body text-gold text-xs tracking-[0.6em] uppercase mb-8">Luxury Bridal Studio</p>
+                <div className="w-20 h-px mx-auto mb-6" style={{background:'rgba(168,132,58,0.6)'}} />
+                <h1 className="font-display font-light text-6xl md:text-8xl text-white tracking-widest leading-tight">
+                  Henna<br />Mansion
                 </h1>
-
-                <div className="w-24 h-px bg-gold/50 mx-auto mt-6" />
-
-                <p className="text-champagne/60 tracking-[0.3em] text-sm mt-4 font-body">
-                  Where Art Meets Tradition
-                </p>
-
-                <Link
-                  href="/contact"
-                  className="mt-10 inline-block border border-champagne/70 text-champagne px-12 py-5 text-xs tracking-[0.4em] uppercase hover:bg-champagne hover:text-text transition-all duration-500"
-                >
-                  Book a Consultation
+                <div className="w-20 h-px mx-auto mt-6 mb-8" style={{background:'rgba(168,132,58,0.6)'}} />
+                <p className="font-body text-white/60 text-sm tracking-[0.3em] mb-10">Where Art Meets Tradition</p>
+                <Link href="/contact" className="font-body border border-gold/80 text-white px-12 py-4 text-xs tracking-[0.35em] uppercase hover:bg-gold/80 transition-all duration-400">
+                  Explore Our Services
                 </Link>
               </div>
             </div>
