@@ -34,12 +34,6 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      style={
-        {
-          '--font-display': `var(${cormorant.variable})`,
-          '--font-body': `var(${jost.variable})`,
-        } as React.CSSProperties
-      }
       className={`${cormorant.variable} ${jost.variable}`}
     >
       <body>
