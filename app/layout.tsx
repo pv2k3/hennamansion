@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import { Cormorant_Garamond, Jost } from 'next/font/google'
 import './globals.css'
 import AOSInit from './components/AOSInit'
+import Navbar from './components/Navbar'
+import Footer from './components/Footer'
 
 const cormorant = Cormorant_Garamond({
   variable: '--font-cormorant',
@@ -42,7 +44,9 @@ export default function RootLayout({
     >
       <body>
         <AOSInit />
+        <Navbar />
         {children}
+        <Footer />
       </body>
     </html>
   )
