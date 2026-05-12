@@ -19,18 +19,18 @@ const services = [
 
 export default function Footer() {
   return (
-    <footer style={{ backgroundColor: '#111810' }}>
+    <footer style={{ backgroundColor: '#1A0A0E' }}>
       {/* Main grid */}
       <div className="max-w-7xl mx-auto px-6 md:px-12 pt-16 pb-10 grid grid-cols-1 md:grid-cols-4 gap-12">
         {/* Col 1 — Brand */}
         <div className="flex flex-col gap-4">
           <Link
             href="/"
-            className="font-display text-gold text-3xl font-light tracking-widest leading-none"
+            className="font-display text-champagne text-2xl font-light tracking-widest leading-none"
           >
             Henna Mansion
           </Link>
-          <p className="font-body text-muted text-sm italic">
+          <p className="font-body text-taupe text-sm italic">
             Where Art Meets Tradition
           </p>
           <div className="flex items-center gap-5 mt-2">
@@ -40,7 +40,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="text-muted hover:text-gold transition-colors"
+              className="text-taupe hover:text-gold transition-colors"
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
@@ -54,7 +54,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
-              className="text-muted hover:text-gold transition-colors"
+              className="text-taupe hover:text-gold transition-colors"
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
@@ -66,7 +66,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
-              className="text-muted hover:text-gold transition-colors"
+              className="text-taupe hover:text-gold transition-colors"
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
@@ -78,10 +78,7 @@ export default function Footer() {
 
         {/* Col 2 — Quick Links */}
         <div>
-          <h3
-            className="font-body text-gold text-xs tracking-widest mb-5"
-            style={{ fontVariant: 'small-caps' }}
-          >
+          <h3 className="font-body text-gold text-xs tracking-[0.4em] uppercase mb-6">
             Quick Links
           </h3>
           <ul className="flex flex-col gap-3">
@@ -89,7 +86,7 @@ export default function Footer() {
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="font-body text-muted text-sm hover:text-gold transition-colors"
+                  className="font-body text-taupe/80 text-sm hover:text-champagne transition-colors"
                 >
                   {link.label}
                 </Link>
@@ -100,15 +97,12 @@ export default function Footer() {
 
         {/* Col 3 — Services */}
         <div>
-          <h3
-            className="font-body text-gold text-xs tracking-widest mb-5"
-            style={{ fontVariant: 'small-caps' }}
-          >
+          <h3 className="font-body text-gold text-xs tracking-[0.4em] uppercase mb-6">
             Services
           </h3>
           <ul className="flex flex-col gap-3">
             {services.map((s) => (
-              <li key={s} className="font-body text-muted text-sm">
+              <li key={s} className="font-body text-taupe/80 text-sm">
                 {s}
               </li>
             ))}
@@ -117,25 +111,22 @@ export default function Footer() {
 
         {/* Col 4 — Contact */}
         <div>
-          <h3
-            className="font-body text-gold text-xs tracking-widest mb-5"
-            style={{ fontVariant: 'small-caps' }}
-          >
+          <h3 className="font-body text-gold text-xs tracking-[0.4em] uppercase mb-6">
             Contact
           </h3>
           <ul className="flex flex-col gap-3">
-            <li className="font-body text-muted text-sm">📍 Lucknow, UP</li>
-            <li className="font-body text-muted text-sm">📞 +91 98765 43210</li>
-            <li className="font-body text-muted text-sm">✉ info@hennamansion.com</li>
+            <li className="font-body text-taupe/80 text-sm">📍 Lucknow, UP</li>
+            <li className="font-body text-taupe/80 text-sm">📞 +91 98765 43210</li>
+            <li className="font-body text-taupe/80 text-sm">✉ info@hennamansion.com</li>
           </ul>
         </div>
       </div>
 
-      <hr className="gold-rule" />
+      <hr className="gold-rule my-8" />
 
       {/* Bottom bar */}
       <div className="py-5 text-center">
-        <p className="font-body text-muted text-xs tracking-wide">
+        <p className="font-body text-taupe/50 text-xs tracking-wide">
           © 2024 Henna Mansion. All rights reserved.
         </p>
       </div>

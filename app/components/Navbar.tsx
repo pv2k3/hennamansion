@@ -22,22 +22,16 @@ export default function Navbar() {
 
   return (
     <>
-      <nav
-        className="sticky top-0 z-50 h-16 flex items-center px-6 md:px-12"
-        style={{ background: 'rgba(13,13,13,0.90)', backdropFilter: 'blur(12px)' }}
-      >
+      <nav className="sticky top-0 z-50 h-16 flex items-center px-6 md:px-12 bg-ivory/95 backdrop-blur-md border-b border-taupe/20">
         {/* Logo */}
         <div className="flex flex-col leading-none">
           <Link
             href="/"
-            className="font-display text-gold text-xl font-light tracking-widest hover:opacity-80 transition-opacity"
+            className="font-display text-burgundy text-xl font-light tracking-widest hover:opacity-80 transition-opacity"
           >
             Henna Mansion
           </Link>
-          <span
-            className="font-body text-green tracking-[0.3em]"
-            style={{ fontSize: '10px' }}
-          >
+          <span className="font-body text-gold tracking-[0.4em]" style={{ fontSize: '9px' }}>
             BRIDAL STUDIO
           </span>
         </div>
@@ -48,23 +42,23 @@ export default function Navbar() {
             <div key={link.href} className="flex items-center">
               <Link
                 href={link.href}
-                className={`font-body text-xs tracking-widest px-4 py-1 transition-colors border-b-2 ${
+                className={`font-body text-xs tracking-[0.2em] uppercase px-4 py-1 transition-colors border-b-2 ${
                   isActive(link.href)
-                    ? 'text-gold border-gold'
-                    : 'text-muted border-transparent hover:text-gold'
+                    ? 'text-burgundy border-burgundy pb-0.5'
+                    : 'text-text border-transparent hover:text-burgundy'
                 }`}
               >
                 {link.label}
               </Link>
               {idx < navLinks.length - 1 && (
-                <span className="text-gold opacity-50 select-none">·</span>
+                <span className="text-taupe select-none">·</span>
               )}
             </div>
           ))}
 
           <Link
             href="/contact"
-            className="font-body ml-6 border border-gold text-gold px-5 py-2 text-xs tracking-widest transition-all hover:bg-green hover:border-green hover:text-ivory"
+            className="font-body ml-6 border border-burgundy text-burgundy px-5 py-2 text-xs tracking-widest transition-all hover:bg-burgundy hover:text-ivory"
           >
             Book Now
           </Link>
@@ -76,20 +70,17 @@ export default function Navbar() {
           onClick={() => setMenuOpen(true)}
           aria-label="Open menu"
         >
-          <span className="block h-px w-7 bg-gold" />
-          <span className="block h-px w-5 bg-gold" />
-          <span className="block h-px w-7 bg-gold" />
+          <span className="block h-px w-7 bg-text" />
+          <span className="block h-px w-5 bg-text" />
+          <span className="block h-px w-7 bg-text" />
         </button>
       </nav>
 
       {/* Mobile full-screen overlay */}
       {menuOpen && (
-        <div
-          className="fixed inset-0 z-[100] flex flex-col items-center justify-center"
-          style={{ background: 'rgba(13,13,13,0.97)' }}
-        >
+        <div className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-ivory">
           <button
-            className="absolute top-5 right-6 text-gold text-3xl font-light leading-none"
+            className="absolute top-5 right-6 text-burgundy text-3xl font-light leading-none"
             onClick={() => setMenuOpen(false)}
             aria-label="Close menu"
           >
@@ -103,7 +94,7 @@ export default function Navbar() {
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
                 className={`font-display text-3xl font-light tracking-widest transition-colors ${
-                  isActive(link.href) ? 'text-gold' : 'text-ivory hover:text-gold'
+                  isActive(link.href) ? 'text-gold' : 'text-burgundy hover:text-gold'
                 }`}
               >
                 {link.label}
@@ -113,7 +104,7 @@ export default function Navbar() {
             <Link
               href="/contact"
               onClick={() => setMenuOpen(false)}
-              className="mt-4 font-body border border-gold text-gold px-8 py-3 text-xs tracking-widest hover:bg-green hover:border-green hover:text-ivory transition-all"
+              className="mt-4 font-body border border-burgundy text-burgundy px-8 py-3 text-xs tracking-widest hover:bg-burgundy hover:text-ivory transition-all"
             >
               Book Now
             </Link>

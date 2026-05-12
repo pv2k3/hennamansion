@@ -8,7 +8,7 @@ interface PageHeroProps {
 
 export default function PageHero({ title, subtitle, image }: PageHeroProps) {
   return (
-    <section className="relative h-[50vh] min-h-[300px] flex items-center justify-center overflow-hidden">
+    <section className="relative h-[60vh] min-h-100 flex items-center justify-center overflow-hidden">
       {/* Background image */}
       <Image
         src={image}
@@ -18,19 +18,19 @@ export default function PageHero({ title, subtitle, image }: PageHeroProps) {
         priority
       />
 
-      {/* Dark overlay */}
-      <div className="absolute inset-0 bg-black/60" />
+      {/* Overlay */}
+      <div className="absolute inset-0 bg-bg-dark/50" />
 
       {/* Content */}
       <div
         data-aos="fade-up"
         className="relative z-10 flex flex-col items-center text-center px-6"
       >
-        <h1 className="font-display font-light tracking-[0.15em] text-4xl md:text-6xl text-ivory">
+        <h1 className="font-display font-light tracking-[0.2em] text-5xl md:text-7xl text-ivory">
           {title}
         </h1>
         {subtitle && (
-          <p className="mt-4 font-body text-muted tracking-widest text-sm uppercase">
+          <p className="mt-4 font-body text-champagne/80 tracking-[0.4em] text-sm uppercase">
             {subtitle}
           </p>
         )}

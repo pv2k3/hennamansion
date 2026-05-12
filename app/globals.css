@@ -1,39 +1,40 @@
 @import "tailwindcss";
 @import "aos/dist/aos.css";
 
-/* ─── Color & Font Variables ─────────────────────────────────── */
 :root {
-  --color-bg: #0d0d0d;
-  --color-bg-alt: #111810;
-  --color-green: #4A7C59;
-  --color-green-dark: #2a4a33;
-  --color-gold: #C9A84C;
-  --color-gold-light: #E8C97A;
-  --color-ivory: #F2EDD7;
-  --color-text: #D4CCB8;
-  --color-muted: #888880;
-
+  --color-bg: #FAF7F2;
+  --color-bg-alt: #F5EDE0;
+  --color-bg-dark: #1A0A0E;
+  --color-burgundy: #6B1F2A;
+  --color-burgundy-dark: #4A1520;
+  --color-gold: #B8860B;
+  --color-gold-light: #D4A843;
+  --color-champagne: #F5E6C8;
+  --color-ivory: #FFFDF9;
+  --color-text: #2C1810;
+  --color-muted: #8B7355;
+  --color-taupe: #C4A882;
   --font-display: var(--font-cormorant);
   --font-body: var(--font-jost);
 }
 
-/* ─── Tailwind 4 Theme Extension ─────────────────────────────── */
 @theme {
-  --color-bg: #0d0d0d;
-  --color-bg-alt: #111810;
-  --color-green: #4A7C59;
-  --color-green-dark: #2a4a33;
-  --color-gold: #C9A84C;
-  --color-gold-light: #E8C97A;
-  --color-ivory: #F2EDD7;
-  --color-text: #D4CCB8;
-  --color-muted: #888880;
-
+  --color-bg: #FAF7F2;
+  --color-bg-alt: #F5EDE0;
+  --color-bg-dark: #1A0A0E;
+  --color-burgundy: #6B1F2A;
+  --color-burgundy-dark: #4A1520;
+  --color-gold: #B8860B;
+  --color-gold-light: #D4A843;
+  --color-champagne: #F5E6C8;
+  --color-ivory: #FFFDF9;
+  --color-text: #2C1810;
+  --color-muted: #8B7355;
+  --color-taupe: #C4A882;
   --font-display: var(--font-cormorant);
   --font-body: var(--font-jost);
 }
 
-/* ─── Base Styles ────────────────────────────────────────────── */
 html {
   background-color: var(--color-bg);
   color: var(--color-text);
@@ -49,7 +50,6 @@ body {
   min-height: 100dvh;
 }
 
-/* ─── Typography Helpers ─────────────────────────────────────── */
 .font-display {
   font-family: var(--font-display), 'Cormorant Garamond', Georgia, serif;
 }
@@ -58,20 +58,16 @@ body {
   font-family: var(--font-body), 'Jost', sans-serif;
 }
 
-/* ─── Gold Horizontal Rule ───────────────────────────────────── */
+/* Gold horizontal rule */
 .gold-rule {
   border: none;
   height: 1px;
-  background: linear-gradient(
-    to right,
-    transparent,
-    var(--color-gold),
-    transparent
-  );
+  background: linear-gradient(to right, transparent, var(--color-gold), transparent);
   width: 100%;
+  opacity: 0.5;
 }
 
-/* ─── Ornamental Divider ─────────────────────────────────────── */
+/* Ornamental divider */
 .ornament {
   display: flex;
   align-items: center;
@@ -79,28 +75,19 @@ body {
   color: var(--color-gold);
   text-align: center;
 }
-
 .ornament::before,
 .ornament::after {
   content: '';
   flex: 1;
   height: 1px;
-  background: linear-gradient(
-    to right,
-    transparent,
-    var(--color-gold)
-  );
+  background: linear-gradient(to right, transparent, var(--color-gold));
+  opacity: 0.5;
 }
-
 .ornament::after {
-  background: linear-gradient(
-    to left,
-    transparent,
-    var(--color-gold)
-  );
+  background: linear-gradient(to left, transparent, var(--color-gold));
 }
 
-/* ─── Henna Pattern Background ──────────────────────────────── */
+/* Subtle cream pattern for sections */
 .pattern-bg {
-  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C9A84C' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23B8860B' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
 }
