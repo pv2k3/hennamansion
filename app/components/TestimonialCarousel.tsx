@@ -28,7 +28,7 @@ const testimonials = [
 
 export default function TestimonialCarousel() {
   return (
-    <section className="bg-bg-alt py-24">
+    <section className="py-32 bg-champagne">
       <div className="max-w-4xl mx-auto px-6">
         <SectionHeading label="What Brides Say" title="Stories of Joy" />
 
@@ -40,22 +40,25 @@ export default function TestimonialCarousel() {
         >
           {testimonials.map((t, i) => (
             <SwiperSlide key={i}>
-              <div className="flex flex-col items-center text-center px-4">
+              <div className="max-w-3xl mx-auto text-center px-8">
                 {/* Star rating */}
-                <div className="flex gap-1 text-gold text-lg mb-6" aria-label="5 stars">
+                <div className="flex gap-1 text-gold text-lg mb-6 justify-center" aria-label="5 stars">
                   {'★★★★★'.split('').map((star, j) => (
                     <span key={j}>{star}</span>
                   ))}
                 </div>
 
                 {/* Quote */}
-                <p className="font-display italic text-ivory text-xl md:text-2xl leading-relaxed max-w-2xl">
-                  <span className="text-gold not-italic mr-2 text-3xl leading-none align-top">❝</span>
+                <p className="font-display text-2xl md:text-3xl text-text font-light italic leading-relaxed tracking-wide">
+                  <span className="text-gold text-5xl font-display leading-none not-italic mr-2 align-top">❝</span>
                   {t.quote}
                 </p>
 
+                {/* Divider */}
+                <div className="w-16 h-px bg-gold/40 mx-auto mt-8 mb-4" />
+
                 {/* Client name */}
-                <p className="mt-8 text-gold tracking-widest text-sm font-body uppercase">
+                <p className="text-burgundy tracking-widest text-sm uppercase font-body mt-6">
                   {t.name}
                   <span className="text-muted normal-case tracking-normal ml-2">— {t.location}</span>
                 </p>

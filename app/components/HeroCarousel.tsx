@@ -15,44 +15,63 @@ const slides = [
 
 export default function HeroCarousel() {
   return (
-    <Swiper
-      modules={[Autoplay, EffectFade, Pagination]}
-      effect="fade"
-      loop
-      autoplay={{ delay: 4000, disableOnInteraction: false }}
-      pagination={{ clickable: true }}
-      className="w-full h-screen"
-    >
-      {slides.map((src, i) => (
-        <SwiperSlide key={i}>
-          <div
-            className="relative w-full h-screen bg-center bg-cover"
-            style={{ backgroundImage: `url('${src}')` }}
-          >
-            {/* Dark overlay */}
-            <div className="absolute inset-0 bg-black/50" />
+    <>
+      <style>{`
+        .swiper-pagination-bullet {
+          background: #B8860B !important;
+          opacity: 0.5;
+        }
+        .swiper-pagination-bullet-active {
+          background: #B8860B !important;
+          opacity: 1;
+        }
+      `}</style>
+      <Swiper
+        modules={[Autoplay, EffectFade, Pagination]}
+        effect="fade"
+        loop
+        autoplay={{ delay: 4000, disableOnInteraction: false }}
+        pagination={{ clickable: true }}
+        className="w-full h-screen"
+      >
+        {slides.map((src, i) => (
+          <SwiperSlide key={i}>
+            <div
+              className="relative w-full h-screen bg-center bg-cover"
+              style={{ backgroundImage: `url('${src}')` }}
+            >
+              {/* Overlay */}
+              <div className="absolute inset-0 bg-bg-dark/45" />
 
-            {/* Centered content */}
-            <div className="relative z-10 flex flex-col items-center justify-center h-full text-center px-6">
-              <p className="font-body text-gold tracking-[0.5em] text-xs uppercase mb-6">
-                Luxury Bridal Studio
-              </p>
-              <h1 className="font-display font-light text-6xl md:text-8xl text-ivory tracking-wide mb-4">
-                Henna Mansion
-              </h1>
-              <p className="text-muted tracking-[0.3em] text-sm mb-8">
-                Where Art Meets Tradition
-              </p>
-              <Link
-                href="/contact"
-                className="font-body border border-gold text-gold px-10 py-4 tracking-[0.3em] text-xs hover:bg-gold hover:text-bg transition-all mt-8"
-              >
-                Book a Consultation
-              </Link>
+              {/* Centered content */}
+              <div className="relative z-10 flex flex-col items-center justify-center h-full text-center px-6">
+                <p className="text-champagne/80 text-xs tracking-[0.6em] uppercase font-body mb-6">
+                  Luxury Bridal Studio
+                </p>
+
+                <div className="w-24 h-px bg-gold/50 mx-auto mb-6" />
+
+                <h1 className="font-display font-light text-7xl md:text-9xl text-ivory tracking-[0.12em]">
+                  Henna Mansion
+                </h1>
+
+                <div className="w-24 h-px bg-gold/50 mx-auto mt-6" />
+
+                <p className="text-champagne/60 tracking-[0.3em] text-sm mt-4 font-body">
+                  Where Art Meets Tradition
+                </p>
+
+                <Link
+                  href="/contact"
+                  className="mt-10 inline-block border border-champagne/70 text-champagne px-12 py-5 text-xs tracking-[0.4em] uppercase hover:bg-champagne hover:text-text transition-all duration-500"
+                >
+                  Book a Consultation
+                </Link>
+              </div>
             </div>
-          </div>
-        </SwiperSlide>
-      ))}
-    </Swiper>
+          </SwiperSlide>
+        ))}
+      </Swiper>
+    </>
   )
 }
