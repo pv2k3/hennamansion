@@ -1,0 +1,17 @@
+'use client'
+
+import { useEffect } from 'react'
+
+export default function AOSInit() {
+  useEffect(() => {
+    import('aos').then((AOS) => {
+      AOS.default.init({
+        duration: 900,
+        once: true,
+        easing: 'ease-out-cubic',
+      })
+    })
+  }, [])
+
+  return null
+}
