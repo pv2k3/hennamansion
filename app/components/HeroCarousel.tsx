@@ -7,9 +7,9 @@ import 'swiper/css/effect-fade'
 import 'swiper/css/pagination'
 
 const slides = [
-  { src: 'https://images.unsplash.com/photo-1609902726285-00668009f004?w=1920&q=85', alt: 'Luxury bridal mehendi' },
+  { src: 'https://images.unsplash.com/photo-1525135850648-b42365991054?w=1920&q=85', alt: 'Intricate henna design on bride hands' },
   { src: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=1920&q=85', alt: 'Indian wedding celebration' },
-  { src: 'https://images.unsplash.com/photo-1583508915901-b5f84c1dcde1?w=1920&q=85', alt: 'Bridal portrait' },
+  { src: 'https://images.unsplash.com/photo-1730003873829-09b4b16444c1?w=1920&q=85', alt: 'Bridal mehendi hands' },
 ]
 
 export default function HeroCarousel() {

@@ -20,7 +20,7 @@ const values = [
     symbol: '❋',
     title: 'Heritage',
     desc: 'Rooted in centuries of Indian bridal tradition, every design honours the art forms passed down through generations.',
-    image: 'https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=700&q=85',
+    image: 'https://images.unsplash.com/photo-1525135850648-b42365991054?w=700&q=85',
     delay: '0',
   },
   {
@@ -34,7 +34,7 @@ const values = [
     symbol: '◈',
     title: 'Care',
     desc: 'From the organic ingredients in our henna to the patience in our consultations — care is at the heart of everything we do.',
-    image: 'https://images.unsplash.com/photo-1548142813-c348350df52b?w=700&q=85',
+    image: 'https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=700&q=85',
     delay: '300',
   },
 ]
@@ -46,7 +46,7 @@ export default function AboutPage() {
       <PageHero
         title="Our Story"
         subtitle="The art behind every bride's dream"
-        image="https://images.unsplash.com/photo-1583508915901-b5f84c1dcde1?w=1920&q=85"
+        image="https://images.unsplash.com/photo-1730003873829-09b4b16444c1?w=1920&q=85"
       />
 
       {/* 2. Story Section */}
@@ -64,7 +64,7 @@ export default function AboutPage() {
             </div>
             <div className="absolute -bottom-10 -right-10 w-52 h-64 border-4 border-white shadow-2xl overflow-hidden">
               <Image
-                src="https://images.unsplash.com/photo-1609902726285-00668009f004?w=500&q=85"
+                src="https://images.unsplash.com/photo-1525135850648-b42365991054?w=500&q=85"
                 alt="Bridal mehendi detail"
                 fill
                 className="object-cover"

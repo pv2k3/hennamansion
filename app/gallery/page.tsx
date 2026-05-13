@@ -8,25 +8,25 @@ import SectionHeading from '../components/SectionHeading'
 
 const images = [
   // Bridal Mehendi (5)
-  { src: 'https://images.unsplash.com/photo-1609902726285-00668009f004?w=800&q=85', alt: 'Intricate bridal mehendi design', category: 'Bridal Mehendi' },
-  { src: 'https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=800&q=85', alt: 'Henna art on hands', category: 'Bridal Mehendi' },
-  { src: 'https://images.unsplash.com/photo-1516478379578-ea8bea43365f?w=800&q=85', alt: 'Elegant mehendi patterns', category: 'Bridal Mehendi' },
-  { src: 'https://images.unsplash.com/photo-1455165814004-1126a7199f9b?w=800&q=85', alt: 'Traditional mehendi art', category: 'Bridal Mehendi' },
-  { src: 'https://images.unsplash.com/photo-1512341689857-198e7e2f3ca8?w=800&q=85', alt: 'Vibrant henna design', category: 'Bridal Mehendi' },
+  { src: 'https://images.unsplash.com/photo-1525135850648-b42365991054?w=800&q=85', alt: 'Intricate bridal mehendi design', category: 'Bridal Mehendi' },
+  { src: 'https://images.unsplash.com/photo-1730003873829-09b4b16444c1?w=800&q=85', alt: 'Henna art on hands', category: 'Bridal Mehendi' },
+  { src: 'https://images.unsplash.com/photo-1590736704728-f4730bb30770?w=800&q=85', alt: 'Elegant bridal jewelry', category: 'Bridal Mehendi' },
+  { src: 'https://images.unsplash.com/photo-1457972729786-0411a3b2b626?w=800&q=85', alt: 'Nail art and beauty', category: 'Bridal Mehendi' },
+  { src: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800&q=85', alt: 'Bridal beauty preparation', category: 'Bridal Mehendi' },
   // Makeup (4)
   { src: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=85', alt: 'Bridal makeup look', category: 'Makeup' },
-  { src: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=85', alt: 'Luxury bridal makeup', category: 'Makeup' },
+  { src: 'https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=800&q=85', alt: 'Luxury eyeshadow palette', category: 'Makeup' },
   { src: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=800&q=85', alt: 'Bridal portrait', category: 'Makeup' },
   { src: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=85', alt: 'Beautiful bride', category: 'Makeup' },
   // Hairstyle (4)
-  { src: 'https://images.unsplash.com/photo-1548142813-c348350df52b?w=800&q=85', alt: 'Bridal hairstyle', category: 'Hairstyle' },
-  { src: 'https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?w=800&q=85', alt: 'Elegant hair styling', category: 'Hairstyle' },
-  { src: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&q=85', alt: 'Bridal hair art', category: 'Hairstyle' },
-  { src: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=800&q=85', alt: 'Wedding hairstyle', category: 'Hairstyle' },
+  { src: 'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&q=85', alt: 'Bridal beauty treatment', category: 'Hairstyle' },
+  { src: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=85', alt: 'Elegant beauty essentials', category: 'Hairstyle' },
+  { src: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&q=85', alt: 'Bridal portrait', category: 'Hairstyle' },
+  { src: 'https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&q=85', alt: 'Bridal portrait shoot', category: 'Hairstyle' },
   // Events (3)
   { src: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=85', alt: 'Wedding celebration', category: 'Events' },
-  { src: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=85', alt: 'Bridal ceremony', category: 'Events' },
-  { src: 'https://images.unsplash.com/photo-1583508915901-b5f84c1dcde1?w=800&q=85', alt: 'Bridal portrait shoot', category: 'Events' },
+  { src: 'https://images.unsplash.com/photo-1529636798458-92182e662485?w=800&q=85', alt: 'Wedding floral arch', category: 'Events' },
+  { src: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=85', alt: 'Wedding decor', category: 'Events' },
 ]
 
 const categories = ['All', 'Bridal Mehendi', 'Makeup', 'Hairstyle', 'Events']
@@ -39,7 +39,7 @@ export default function GalleryPage() {
 
   return (
     <>
-      <PageHero title="Our Portfolio" subtitle="Every design tells a love story" image="https://images.unsplash.com/photo-1609902726285-00668009f004?w=1920&q=85" />
+      <PageHero title="Our Portfolio" subtitle="Every design tells a love story" image="https://images.unsplash.com/photo-1525135850648-b42365991054?w=1920&q=85" />
 
       <section className="py-24 bg-bg">
         <div className="max-w-7xl mx-auto px-6">

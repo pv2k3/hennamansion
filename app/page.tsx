@@ -83,7 +83,7 @@ export default function Home() {
               {/* Second image — left, top, overlapping */}
               <div className="absolute left-0 top-8 w-2/5 h-52 overflow-hidden border-4 border-white shadow-lg z-10">
                 <Image
-                  src="https://images.unsplash.com/photo-1609902726285-00668009f004?w=500&q=85"
+                  src="https://images.unsplash.com/photo-1525135850648-b42365991054?w=500&q=85"
                   fill
                   alt="Bridal mehendi"
                   className="object-cover"
@@ -92,7 +92,7 @@ export default function Home() {
               {/* Third image — left, bottom */}
               <div className="absolute left-4 bottom-8 w-2/5 h-48 overflow-hidden border-4 border-white shadow-lg z-10">
                 <Image
-                  src="https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=500&q=85"
+                  src="https://images.unsplash.com/photo-1730003873829-09b4b16444c1?w=500&q=85"
                   fill
                   alt="Henna art on hands"
                   className="object-cover"
@@ -120,7 +120,7 @@ export default function Home() {
             {/* Row 1 */}
             <div className="col-span-2 relative h-64 overflow-hidden group" data-aos="fade-up" data-aos-delay="0">
               <Image
-                src="https://images.unsplash.com/photo-1609902726285-00668009f004?w=900&q=85"
+                src="https://images.unsplash.com/photo-1730003873829-09b4b16444c1?w=900&q=85"
                 fill
                 alt="Bridal mehendi art"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -145,7 +145,7 @@ export default function Home() {
             {/* Row 2 */}
             <div className="col-span-1 relative h-60 overflow-hidden group" data-aos="fade-up" data-aos-delay="50">
               <Image
-                src="https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=600&q=85"
+                src="https://images.unsplash.com/photo-1525135850648-b42365991054?w=600&q=85"
                 fill
                 alt="Henna hands"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -153,7 +153,7 @@ export default function Home() {
             </div>
             <div className="col-span-1 relative h-60 overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
               <Image
-                src="https://images.unsplash.com/photo-1548142813-c348350df52b?w=600&q=85"
+                src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=600&q=85"
                 fill
                 alt="Bridal hair"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -161,7 +161,7 @@ export default function Home() {
             </div>
             <div className="col-span-2 relative h-60 overflow-hidden group" data-aos="fade-up" data-aos-delay="150">
               <Image
-                src="https://images.unsplash.com/photo-1583508915901-b5f84c1dcde1?w=900&q=85"
+                src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=900&q=85"
                 fill
                 alt="Bridal portrait"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
@@ -194,7 +194,7 @@ export default function Home() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
             {[
               {
-                img: 'https://images.unsplash.com/photo-1609902726285-00668009f004?w=200&q=80',
+                img: 'https://images.unsplash.com/photo-1525135850648-b42365991054?w=200&q=80',
                 alt: 'Bridal Mehendi',
                 title: 'Bridal Mehendi',
                 desc: 'Intricate patterns crafted with 100% organic henna for the modern bride',
@@ -208,14 +208,14 @@ export default function Home() {
                 delay: '100',
               },
               {
-                img: 'https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=200&q=80',
+                img: 'https://images.unsplash.com/photo-1730003873829-09b4b16444c1?w=200&q=80',
                 alt: 'Organic Henna',
                 title: 'Organic Henna',
                 desc: 'Pure, chemical-free henna products sourced directly from Rajasthan',
                 delay: '200',
               },
               {
-                img: 'https://images.unsplash.com/photo-1548142813-c348350df52b?w=200&q=80',
+                img: 'https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=200&q=80',
                 alt: 'Hair Styling',
                 title: 'Hair Styling',
                 desc: 'Bespoke hairstyling from traditional to contemporary for every occasion',

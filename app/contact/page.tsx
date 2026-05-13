@@ -78,7 +78,7 @@ export default function ContactPage() {
       <PageHero
         title="Get in Touch"
         subtitle="Let's create something beautiful together"
-        image="https://images.unsplash.com/photo-1583508915901-b5f84c1dcde1?w=1920&q=85"
+        image="https://images.unsplash.com/photo-1529636798458-92182e662485?w=1920&q=85"
       />
 
       {/* Contact + Form */}

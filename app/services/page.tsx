@@ -46,7 +46,7 @@ export default function ServicesPage() {
           {/* Image left */}
           <div data-aos="fade-right" className="relative h-[580px]">
             <Image
-              src="https://images.unsplash.com/photo-1609902726285-00668009f004?w=1000&q=85"
+              src="https://images.unsplash.com/photo-1525135850648-b42365991054?w=1000&q=85"
               alt="Bridal Mehendi"
               fill
               className="object-cover"
@@ -126,7 +126,7 @@ export default function ServicesPage() {
           {/* Image left */}
           <div data-aos="fade-right" className="relative h-[580px]">
             <Image
-              src="https://images.unsplash.com/photo-1623934199716-dc28818a6ec7?w=1000&q=85"
+              src="https://images.unsplash.com/photo-1730003873829-09b4b16444c1?w=1000&q=85"
               alt="Organic Henna Products"
               fill
               className="object-cover"
